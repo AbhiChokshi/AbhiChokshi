@@ -1,121 +1,171 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=ABHI%20CHOKSHI&fontSize=65&fontColor=00F5D4&color=0:080B16,50:111B35,100:172554&stroke=00F5D4&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20CYBERSECURITY%20%7C%20GEOINT&descSize=15&descColor=94A3B8&descAlignY=72" width="100%" /><br/><a href="https://github.com/AbhiChokshi">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=Building+Secure+Digital+Solutions;Backend+Engineering+%7C+Java+%26+Spring+Boot;Cybersecurity+%7C+Application+Security;Geospatial+Technology+%7C+GIS;Engineering+Today.+Securing+Tomorrow." />
+</a><br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhi%20Chokshi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Geospatial%20Systems&descAlignY=60&descSize=20" alt="header" />
+""GitHub" (https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github)" (https://github.com/AbhiChokshi)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/abhi-chokshi/)
+""Profile Views" (https://komarev.com/ghpvc/?username=AbhiChokshi&style=for-the-badge&color=00BFA6&label=PROFILE+VIEWS)" (https://github.com/AbhiChokshi)
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+backends+that+scale.;I+turn+maps+and+data+into+products.;Clean+APIs.+Solid+architecture.+Real+impact.;Currently+exploring+Spring+Cloud+Data+Flow." alt="Typing SVG" />
-</a>
+</div>---
 
-<br/>
+"whoami" — About Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=AbhiChokshi&label=Profile%20Views&color=0e75b6&style=flat-square)
-![Followers](https://img.shields.io/github/followers/AbhiChokshi?label=Followers&style=flat-square&color=2c5364)
-![Stars](https://img.shields.io/github/stars/AbhiChokshi?label=Stars&style=flat-square&color=2c5364)
+Hey there! I'm Abhi Chokshi 👋
 
-</div>
+I'm an Associate Project Manager at BISAG-N, with a background in software development and a strong interest in cybersecurity, geospatial technologies, and enterprise application engineering.
 
----
+I enjoy working across the technology stack — from designing backend systems and database architectures to developing interactive GIS applications, integrating authentication systems, and understanding how to secure modern digital infrastructure.
 
-## 👨‍💻 About Me
+My interests go beyond writing code. I enjoy understanding how systems work, identifying weaknesses, improving performance, and building solutions that are reliable, scalable, and secure.
 
-I'm a **Java developer with 2+ years of hands-on experience** building secure, scalable and maintainable applications. I enjoy the space where **backend engineering meets geospatial data**: designing REST APIs, modelling spatial data in PostGIS, and putting it on interactive maps people can actually use.
+name: Abhi Chokshi
+role: Associate Project Manager
+organization: BISAG-N
 
-```java
-public class AbhiChokshi {
+professional_interests:
+  - Software Engineering
+  - Cybersecurity & Application Security
+  - Backend Architecture
+  - Geospatial Technology & GIS
+  - Digital Transformation
 
-    private final String focus      = "Backend & Geospatial Engineering";
-    private final String[] stack    = {"Java", "Spring Boot", "PostgreSQL", "PostGIS", "OpenLayers"};
-    private String currentlyLearning = "Spring Cloud Data Flow (SCDF)";
+primary_stack:
+  - Java
+  - Spring Boot
+  - PostgreSQL
+  - PostGIS
+  - OpenLayers
 
-    public String philosophy() {
-        return "Write code that the next developer thanks you for.";
-    }
-}
-```
+security_focus:
+  - Secure Application Development
+  - Web & API Security
+  - Authentication & Authorization
+  - OWASP Top 10
+  - Linux & Network Security
 
----
+mindset: "Build smart. Think secure. Keep learning."
 
-## 🛠️ Tech Stack
+🛡️ Cybersecurity & Security Research
 
-**Backend**
+Security is an important part of how I approach technology. I'm developing my knowledge of cybersecurity, with an intermediate understanding of application and infrastructure security concepts.
 
-![Java](https://skillicons.dev/icons?i=java,spring,postgres,maven&theme=dark)
+Areas of interest and practical learning:
 
-**Frontend**
+Domain| Focus
+🔐 Application Security| OWASP Top 10, secure coding, common web vulnerabilities
+🌐 Web Security| HTTP security, sessions, cookies, browser security
+🔑 Authentication| SSO, OAuth 2.0 concepts, JWT, access control
+🧪 API Security| API authentication, authorization, input validation
+🐧 Linux Security| Permissions, users, services, system hardening fundamentals
+🌍 Network Security| TCP/IP, ports, protocols, firewalls, network fundamentals
+🔍 Vulnerability Assessment| Understanding vulnerabilities, risk analysis and remediation
+🔒 Data Protection| Encryption concepts, hashing, secure data handling
 
-![Frontend](https://skillicons.dev/icons?i=js,html,css&theme=dark)
+My security philosophy:
 
-**Tools & Workflow**
+«Security shouldn't be an afterthought. It should be part of the architecture from day one.»
 
-![Tools](https://skillicons.dev/icons?i=git,github,postman,idea&theme=dark)
+Interested in ethical security research, defensive security, secure development practices, and authorized security testing.
 
-**Geospatial & API**
+⚙️ Engineering & Technology Stack
 
-[![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net/)
-[![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/)
-[![OpenLayers](https://img.shields.io/badge/OpenLayers-1F6B75?style=for-the-badge&logo=openlayers&logoColor=white)](https://openlayers.org/)
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
-[![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)](https://www.thymeleaf.org/)
+<div align="center">Backend Development
 
----
+<img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate" />Frontend Development
 
-## 🔭 What I Work With
+<img src="https://skillicons.dev/icons?i=javascript,html,css,bootstrap,react" />Database & Geospatial
 
-| 🧩 Area | 💡 What I Do |
-|---|---|
-| **REST API Design** | Clean, documented endpoints with Spring Boot and Swagger |
-| **Spatial Data** | Store, query and analyse geometry with PostgreSQL + PostGIS |
-| **Web Mapping** | Interactive map interfaces using OpenLayers |
-| **GIS Analysis** | Data preparation and visual validation in QGIS |
-| **Server-side UI** | Dynamic pages with Thymeleaf, HTML, CSS and JavaScript |
-| **API Testing** | Request collections and test flows in Postman |
+<img src="https://skillicons.dev/icons?i=postgres,redis" /><img src="https://img.shields.io/badge/PostGIS-Spatial%20Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenLayers-Web%20GIS-1F6B75?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GeoServer-Geospatial%20Services-4A7C59?style=for-the-badge" />
+<img src="https://img.shields.io/badge/QGIS-GIS%20Analysis-589632?style=for-the-badge&logo=qgis&logoColor=white" />Cybersecurity & Systems
 
----
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github" /><img src="https://img.shields.io/badge/OWASP-Application%20Security-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+<img src="https://img.shields.io/badge/REST-API%20Security-0D9488?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SSO-Identity%20%26%20Access-6366F1?style=for-the-badge" />AI, ML & Development Tools
 
-## 🌱 Currently Learning
+<img src="https://skillicons.dev/icons?i=python,vscode,idea,postman,git" /></div>🧠 What I Work On
 
-- ☁️ **Spring Cloud Data Flow (SCDF)**: building and orchestrating data pipelines
+<table>
+<tr>
+<td width="50%" valign="top">🏗️ Enterprise Engineering
 
----
+- Spring Boot applications
+- RESTful API architecture
+- Database optimisation
+- Authentication integrations
+- Application performance
+- Enterprise workflows
 
-## 🚀 Featured Projects
+</td>
+<td width="50%" valign="top">🛡️ Secure Development
 
-<div align="center">
+- Secure authentication flows
+- Access control concepts
+- API security
+- Input validation
+- Vulnerability awareness
+- Secure coding practices
 
-[![Entitlement Machine Learning](https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=Entitlement-Machine-Learning&theme=radical&show_owner=true)](https://github.com/AbhiChokshi/Entitlement-Machine-Learning)
-[![React Auth0 Role Authenticator](https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=React-Auth0-Role-Authenticator&theme=radical&show_owner=true)](https://github.com/AbhiChokshi/React-Auth0-Role-Authenticator)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🌍 Geospatial Engineering
 
-</div>
+- GIS web applications
+- Spatial database design
+- PostGIS queries
+- OpenLayers integration
+- GeoServer services
+- Interactive mapping
 
----
+</td>
+<td width="50%" valign="top">🚀 Project Delivery
 
-## 📊 GitHub Stats
+- Technical planning
+- Requirement analysis
+- System integration
+- Cross-platform coordination
+- Performance improvements
+- Digital transformation
 
-<div align="center">
+</td>
+</tr>
+</table>🚀 Featured Projects
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AbhiChokshi&show_icons=true&hide_border=true&count_private=true&theme=radical" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiChokshi&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
+<div align="center"><a href="https://github.com/AbhiChokshi/Entitlement-Machine-Learning">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=Entitlement-Machine-Learning&theme=tokyonight&hide_border=true" />
+</a><a href="https://github.com/AbhiChokshi/React-Auth0-Role-Authenticator">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=React-Auth0-Role-Authenticator&theme=tokyonight&hide_border=true" />
+</a></div>📊 GitHub Analytics
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AbhiChokshi&theme=radical&hide_border=true" alt="GitHub Streak" />
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbhiChokshi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiChokshi&layout=compact&theme=tokyonight&hide_border=true" /><br/><img width="75%" src="https://streak-stats.demolab.com?user=AbhiChokshi&theme=tokyonight&hide_border=true" /></div>🐍 Contribution Journey
 
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/AbhiChokshi/AbhiChokshi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/></div>Note: The contribution animation requires a GitHub Actions workflow to generate the SVG.
 
----
+🎯 Current Learning Roadmap
 
-## 🤝 Let's Collaborate
+- [ ] Deepen knowledge of OWASP Top 10 and secure coding.
+- [ ] Improve web application and API security skills.
+- [ ] Explore penetration testing methodologies in authorized labs.
+- [ ] Strengthen Linux administration and system security.
+- [ ] Advance Java, Spring Boot and backend architecture.
+- [ ] Explore advanced geospatial and AI-powered applications.
 
-I'm open to interesting projects, especially around **Java backends, REST APIs and geospatial applications**. If you have an idea, a question or just want to talk tech, reach out!
+🤝 Let's Connect
 
-<div align="center">
+I'm interested in connecting with developers, cybersecurity enthusiasts, GIS professionals, and technology leaders.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-chokshi/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/abchokshi)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhiChokshi)
+Whether it's software architecture, application security, geospatial technology, or a new idea worth building — let's connect!
 
-<br/>
+<div align="center"><a href="https://www.linkedin.com/in/abhi-chokshi/">
+<img src="https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a><a href="https://github.com/AbhiChokshi">
+<img src="https://img.shields.io/badge/GitHub-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a><br/><br/>
 
-*⭐ If you like what you see, drop a star on a repo. It keeps me going!*
+"01000001 01100010 01101000 01101001"
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" alt="footer" />
+Code with purpose. Think like an engineer. Build with security in mind.
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:172554,50:111B35,100:080B16" width="100%"/></div>
