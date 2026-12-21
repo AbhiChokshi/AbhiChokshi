@@ -172,6 +172,26 @@ Interested in ethical security research, defensive security, secure development 
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
+## 🛰️ `./geospatial_radar`
+
+<div align="center">
+
+<img src="assets/radar.svg" alt="Animated radar sweeping over PostGIS, OpenLayers, GeoServer and QGIS" width="100%" />
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 📡 `./port_scan`
+
+<div align="center">
+
+<img src="assets/portscan.svg" alt="nmap-style scan listing my stack as open services" width="100%" />
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
 ## 🎮 `./play_dev.exe`
 
 <div align="center">
