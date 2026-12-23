@@ -113,7 +113,10 @@ Interested in ethical security research, defensive security, secure development 
 [![SSO](https://img.shields.io/badge/SSO-Identity%20%26%20Access-6366F1?style=for-the-badge)](https://oauth.net/2/)
 
 **AI, ML & Dev Tools**<br/>
-<img src="https://skillicons.dev/icons?i=python,vscode,idea,postman&theme=dark" alt="Dev tools" />
+<img src="https://skillicons.dev/icons?i=python,ts,nodejs,vscode,idea,postman&theme=dark" alt="Dev tools" /><br/>
+[![MCP Security](https://img.shields.io/badge/MCP-Zero--Trust%20Security-00BFA6?style=for-the-badge)](https://modelcontextprotocol.io/)
+[![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Tooling%20%26%20Guardrails-7C3AED?style=for-the-badge)](https://github.com/AbhiChokshi)
+[![Open VSX](https://img.shields.io/badge/VS%20Code%20%2F%20Cursor%20%2F%20Antigravity-Extensions-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://open-vsx.org/)
 
 </div>
 
@@ -165,6 +168,30 @@ Interested in ethical security research, defensive security, secure development 
 - Cross-platform coordination
 - Performance improvements
 - Digital transformation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 Agentic AI & MCP Security**
+- Zero-trust RBAC firewalls for AI tool calls
+- Cryptographic schema pinning & drift detection
+- Prompt-injection & tool-poisoning defense
+- SQL verb, path traversal & SSRF domain guards
+- Secret-redacting audit trails & env scrubbing
+- Least-privilege policy recommendations
+
+</td>
+<td width="50%" valign="top">
+
+**🧩 Identity, ML & IDE Tooling**
+- Role-based access control (RBAC) & JWT/Auth0 flows
+- ML-assisted entitlement analysis & recommendations
+- Transparent `stdio` JSON-RPC security proxies
+- Cross-IDE extensions (VS Code, Cursor, Antigravity)
+- Policy-as-code presets & automated CI testing
+- Open VSX packaging & developer CLI tooling
 
 </td>
 </tr>
@@ -247,6 +274,7 @@ Interested in ethical security research, defensive security, secure development 
 + [ ] Strengthen Linux administration and system security
 + [ ] Advance Java, Spring Boot and backend architecture
 + [ ] Explore advanced geospatial and AI-powered applications
++ [ ] Build zero-trust security & cross-IDE tooling for Agentic AI / MCP
 ```
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
