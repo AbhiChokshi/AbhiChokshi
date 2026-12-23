@@ -94,28 +94,42 @@ Interested in ethical security research, defensive security, secure development 
 <div align="center">
 
 **Backend**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=dark" alt="Backend" /><br/>
+[![Spring Security](https://img.shields.io/badge/Spring%20Security%206-Auth%20%26%20Hardening-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)](https://spring.io/projects/spring-security)
+[![Spring WebFlux](https://img.shields.io/badge/WebFlux-Reactive%20Proxy-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/)
+[![Thymeleaf](https://img.shields.io/badge/Thymeleaf-Server%20Templates-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)](https://www.thymeleaf.org/)
+[![Docs & Reports](https://img.shields.io/badge/Apache%20POI%20%2F%20PDFBox%20%2F%20iText-Reporting-D22128?style=for-the-badge)](https://pdfbox.apache.org/)
 
 **Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=javascript,html,css,bootstrap,react&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=javascript,html,css,bootstrap,tailwind,jquery,react&theme=dark" alt="Frontend" /><br/>
+[![Charts](https://img.shields.io/badge/Highcharts%20%2F%20Chart.js-MIS%20Analytics-8087E8?style=for-the-badge)](https://www.highcharts.com/)
+[![DataTables](https://img.shields.io/badge/DataTables-Server--Side%20Grids-336791?style=for-the-badge)](https://datatables.net/)
+[![WCAG](https://img.shields.io/badge/WCAG-Accessibility-005A9C?style=for-the-badge)](https://www.w3.org/WAI/)
 
 **Database & Geospatial**<br/>
 <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="Databases" /><br/>
 [![PostGIS](https://img.shields.io/badge/PostGIS-Spatial%20Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net/)
+[![Hibernate Spatial](https://img.shields.io/badge/Hibernate%20Spatial-ORM%20GIS-59666C?style=for-the-badge&logo=hibernate&logoColor=white)](https://hibernate.org/)
 [![OpenLayers](https://img.shields.io/badge/OpenLayers-Web%20GIS-1F6B75?style=for-the-badge)](https://openlayers.org/)
+[![CesiumJS](https://img.shields.io/badge/CesiumJS-3D%20GIS-6CADDF?style=for-the-badge&logo=cesium&logoColor=white)](https://cesium.com/)
+[![MapLibre](https://img.shields.io/badge/MapLibre%20%2F%20WMTS-Tile%20Layers-396CB2?style=for-the-badge)](https://maplibre.org/)
 [![GeoServer](https://img.shields.io/badge/GeoServer-Geospatial%20Services-4A7C59?style=for-the-badge)](https://geoserver.org/)
 [![QGIS](https://img.shields.io/badge/QGIS-GIS%20Analysis-589632?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/)
+[![KML GeoJSON](https://img.shields.io/badge/KML%20%2F%20GeoJSON-Spatial%20Data-2E7D32?style=for-the-badge)](https://geojson.org/)
 
 **Cybersecurity & Systems**<br/>
 <img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" alt="Systems" /><br/>
 [![OWASP](https://img.shields.io/badge/OWASP-Application%20Security-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
 [![REST API Security](https://img.shields.io/badge/REST-API%20Security-0D9488?style=for-the-badge)](https://owasp.org/www-project-api-security/)
-[![SSO](https://img.shields.io/badge/SSO-Identity%20%26%20Access-6366F1?style=for-the-badge)](https://oauth.net/2/)
+[![VAPT](https://img.shields.io/badge/VAPT-Remediation%20%26%20Hardening-B91C1C?style=for-the-badge)](https://owasp.org/)
+[![SSO](https://img.shields.io/badge/SSO%20%2F%20JWT-Identity%20%26%20Access-6366F1?style=for-the-badge)](https://oauth.net/2/)
+[![Crypto](https://img.shields.io/badge/Bouncy%20Castle-Cryptography-4B5563?style=for-the-badge)](https://www.bouncycastle.org/)
 
 **AI, ML & Dev Tools**<br/>
 <img src="https://skillicons.dev/icons?i=python,ts,nodejs,vscode,idea,postman&theme=dark" alt="Dev tools" /><br/>
 [![MCP Security](https://img.shields.io/badge/MCP-Zero--Trust%20Security-00BFA6?style=for-the-badge)](https://modelcontextprotocol.io/)
-[![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Tooling%20%26%20Guardrails-7C3AED?style=for-the-badge)](https://github.com/AbhiChokshi)
+[![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Skills%20%26%20Guardrails-7C3AED?style=for-the-badge)](https://github.com/AbhiChokshi)
+[![Knowledge Graph](https://img.shields.io/badge/Graphify-Code%20Knowledge%20Graphs-0EA5E9?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![Open VSX](https://img.shields.io/badge/VS%20Code%20%2F%20Cursor%20%2F%20Antigravity-Extensions-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://open-vsx.org/)
 
 </div>
@@ -127,23 +141,23 @@ Interested in ethical security research, defensive security, secure development 
 <td width="50%" valign="top">
 
 **🏗️ Enterprise Engineering**
-- Spring Boot applications
-- RESTful API architecture
-- Database optimisation
-- Authentication integrations
-- Application performance
-- Enterprise workflows
+- Spring Boot 2.x → 3.x migrations (Java 17+)
+- RESTful & reactive (WebFlux) API architecture
+- PostgreSQL, Redis & Hibernate Spatial optimization
+- Server-side DataTables, Excel (POI) & PDF reporting
+- Multilingual URL routing & reverse-proxy integration
+- Approval & multi-tier enterprise workflows
 
 </td>
 <td width="50%" valign="top">
 
 **🛡️ Secure Development**
-- Secure authentication flows
-- Access control concepts
-- API security
-- Input validation
-- Vulnerability awareness
-- Secure coding practices
+- VAPT remediation (RCE, injection, XSS/CSRF)
+- Spring Security 6, JWT, SSO & CAPTCHA flows
+- File/PDF parsing hardening & input validation
+- Cryptography (Bouncy Castle) & TLS practices
+- Security-audit workflows & vulnerability triage
+- Web accessibility (WCAG) compliance
 
 </td>
 </tr>
@@ -151,22 +165,22 @@ Interested in ethical security research, defensive security, secure development 
 <td width="50%" valign="top">
 
 **🌍 Geospatial Engineering**
-- GIS web applications
-- Spatial database design
-- PostGIS queries
-- OpenLayers integration
-- GeoServer services
-- Interactive mapping
+- 2D & 3D GIS web apps (OpenLayers, CesiumJS, MapLibre)
+- Spatial boundary, proximity & PostGIS queries
+- Dynamic WMTS, WMS & vector/raster tile layers
+- KML / GeoJSON ingestion & GeoServer services
+- Interactive MIS dashboards & data analytics
+- Schema migrations & query tuning at scale
 
 </td>
 <td width="50%" valign="top">
 
 **🚀 Project Delivery**
-- Technical planning
-- Requirement analysis
-- System integration
-- Cross-platform coordination
-- Performance improvements
+- Technical planning & requirement analysis
+- Major-version platform upgrades & modernization
+- System integration & cross-platform coordination
+- Performance tuning & legacy SQL refactoring
+- Documentation & knowledge-graph mapping
 - Digital transformation
 
 </td>
@@ -188,10 +202,10 @@ Interested in ethical security research, defensive security, secure development 
 **🧩 Identity, ML & IDE Tooling**
 - Role-based access control (RBAC) & JWT/Auth0 flows
 - ML-assisted entitlement analysis & recommendations
-- Transparent `stdio` JSON-RPC security proxies
-- Cross-IDE extensions (VS Code, Cursor, Antigravity)
-- Policy-as-code presets & automated CI testing
-- Open VSX packaging & developer CLI tooling
+- Codebase knowledge graphs & context optimization
+- Custom VS Code, Cursor & Antigravity extensions
+- Reusable Agent Skills (`SKILL.md`) & plugin tooling
+- Open VSX packaging, CLI proxies & CI pipelines
 
 </td>
 </tr>
