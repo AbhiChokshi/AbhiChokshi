@@ -10,6 +10,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4)](https://github.com/AbhiChokshi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhi-chokshi/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbhiChokshi)
 [![Profile Views](https://komarev.com/ghpvc/?username=AbhiChokshi&style=for-the-badge&color=00BFA6&label=PROFILE+VIEWS)](https://github.com/AbhiChokshi)
 
 <img src="assets/divider.svg" width="100%" alt="" />
