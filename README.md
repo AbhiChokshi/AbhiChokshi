@@ -250,8 +250,8 @@ Interested in ethical security research, defensive security, secure development 
 
 <div align="center">
 
-[![Entitlement Machine Learning](https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=Entitlement-Machine-Learning&theme=tokyonight&hide_border=true)](https://github.com/AbhiChokshi/Entitlement-Machine-Learning)
-[![React Auth0 Role Authenticator](https://github-readme-stats.vercel.app/api/pin/?username=AbhiChokshi&repo=React-Auth0-Role-Authenticator&theme=tokyonight&hide_border=true)](https://github.com/AbhiChokshi/React-Auth0-Role-Authenticator)
+[![Entitlement Machine Learning](assets/pin-entitlement-ml.svg)](https://github.com/AbhiChokshi/Entitlement-Machine-Learning)
+[![React Auth0 Role Authenticator](assets/pin-react-auth0.svg)](https://github.com/AbhiChokshi/React-Auth0-Role-Authenticator)
 
 </div>
 
@@ -259,8 +259,8 @@ Interested in ethical security research, defensive security, secure development 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbhiChokshi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiChokshi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="175" src="assets/github-stats.svg" alt="GitHub stats" />
+<img height="175" src="assets/top-langs.svg" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbhiChokshi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 

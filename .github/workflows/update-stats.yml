@@ -1,0 +1,35 @@
+name: Update Profile Stat Cards
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Tokyo Night SVG cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          OUT_DIR: assets
+        run: python3 .github/scripts/generate_cards.py
+      - name: Commit updated cards if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No stat changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/top-langs.svg assets/pin-*.svg
+          git commit -m "chore: refresh profile SVG stat cards"
+          git push
