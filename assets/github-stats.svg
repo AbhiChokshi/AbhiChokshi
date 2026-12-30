@@ -7,7 +7,7 @@
   
   <circle cx="24" cy="54" r="3.5" fill="#00F5D4"/>
   <text x="36" y="58" fill="#c0caf5" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5">Public Repositories</text>
-  <text x="278" y="58" text-anchor="end" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">6</text>
+  <text x="278" y="58" text-anchor="end" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">8</text>
   <circle cx="24" cy="78" r="3.5" fill="#f7b955"/>
   <text x="36" y="82" fill="#c0caf5" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5">Total Stars Earned</text>
   <text x="278" y="82" text-anchor="end" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">0</text>
@@ -22,7 +22,7 @@
   <text x="278" y="154" text-anchor="end" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">2018</text>
   <circle cx="342" cy="96" r="34" fill="none" stroke="#2f354f" stroke-width="5"/>
   <circle cx="342" cy="96" r="34" fill="none" stroke="#00F5D4" stroke-width="5" stroke-dasharray="176 214" stroke-linecap="round" transform="rotate(-90 342 96)"/>
-  <text x="342" y="94" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">6</text>
+  <text x="342" y="94" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">8</text>
   <text x="342" y="109" text-anchor="middle" fill="#a9b1d6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">REPOS</text>
 
 </svg>
